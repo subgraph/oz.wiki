@@ -131,7 +131,7 @@ In Oz when you launch evince to read a document, the sandbox filesystem does not
 
 **Deny attacker ability to execute arbitrary code**
 
-This can mean different things depending on the character of the initial vulnerability.  If the vulnerability is a memory corruption vulnerability which allows an attacker to execute arbitrary machine code (either injected by the attacker, or scavanged ROP gadgets in executable address space) then only restrictions possible are to deny access to kernel facilities (see next section).
+This can mean different things depending on the character of the initial vulnerability.  If the vulnerability is a memory corruption vulnerability which allows an attacker to execute arbitrary machine code (either injected by the attacker, or scavenged ROP gadgets in executable address space) then only restrictions possible are to deny access to kernel facilities (see next section).
 
 Other types of attacker controlled execution vulnerabilities allow running executable files from the filesystem and then leverage this ability into arbitrary control of the system.  To prevent the attacker from being able to execute any code they want the filesystem is set up to not permit execution from any writable directories.  Additionally, access to script language interpreters is restricted when possible.
 
