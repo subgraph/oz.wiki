@@ -6,7 +6,7 @@ OZ supports per-application seccomp whitelist or blacklist policies. Whitelist p
 
 Whitelist policies are appropriate when an application's profile of required system calls is well understood enough such that a precise policy can be created. Blacklist policies are appropriate when a whitelist policy does not yet exist or cannot be created for whatever reason. Oz includes a generic blacklist policy that will work "out of the box" with a large number of applications. This policy restricts system least unlikely to be used by most sandboxed applications.
 
-Oz seccomp can run in either enforcing or non-enforcing mode, and this is defined an application's Oz policy document. In enforcing mode, Oz seccomp instructs the kernel to terminate processes that violate seccomp policies (i.e. by attempting to run a restricted system call). In non-enforcing mode, system calls are permitted even if restricted, and seccomp filter matches are logged. Non-enforcing mode is meant for policy development and debugging.
+Oz seccomp can run in either enforcing or [Oz-Seccomp-Non-Enforcement-Mode](https://github.com/subgraph/oz/wiki/Oz-Seccomp-Non-Enforcement-Mode), and this is defined an application's Oz policy document. In enforcing mode, Oz seccomp instructs the kernel to terminate processes that violate seccomp policies (i.e. by attempting to run a restricted system call). In non-enforcing mode, system calls are permitted even if restricted, and seccomp filter matches are logged. Non-enforcing mode is meant for policy development and debugging.
 
 ## Oz Seccomp Configuration
 
@@ -31,8 +31,6 @@ Oz general seccomp configuration is defined in each Oz application policy docume
 **Blacklist/Whitelist:** These are the locations of the seccomp policy documents. Oz seccomp policy document format is described in the next section.
 
 _Note that for now, the Oz policy as well as the seccomp policies must be whitelisted and accessible in the sandbox filesystem._
-
-## Seccomp Policies
 
 ## Seccomp Policies
 
