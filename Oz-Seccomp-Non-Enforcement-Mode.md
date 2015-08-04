@@ -23,7 +23,7 @@ When an application is configured to run without seccomp enforcement, the OZ oz-
 
 Audit events are (for now) written to the oz-daemon output and look like this:
 
-    [...]
+    [..]
     2015/08/03 22:56:10 [evince] (stderr) I ==============================================
     2015/08/03 22:56:10 [evince] (stderr) seccomp hit on sandbox pid 40 (/usr/bin/dbus-launch --autolaunch... --binary-syntax --close-stderr) syscall connect (42): 
     2015/08/03 22:56:10 [evince] (stderr) 
@@ -50,6 +50,13 @@ Audit events are (for now) written to the oz-daemon output and look like this:
     2015/08/03 22:56:10 [evince] (stderr) 
     2015/08/03 22:56:10 [evince] (stderr) I ==============================================
     2015/08/03 22:56:10 [evince] (stderr) seccomp hit on sandbox pid 38 (/usr/bin/evince.unsafe) syscall wait4 (61): 
-    [...]
+    [..]
+    2015/08/04 01:58:08 [evince] (stderr) I ==============================================
+    2015/08/04 01:58:08 [evince] (stderr) seccomp hit on sandbox pid 39 (/usr/bin/evince.unsafe) syscall stat (4): 
+    2015/08/04 01:58:08 [evince] (stderr) 
+    2015/08/04 01:58:08 [evince] (stderr) stat("/usr/share/fonts/X11/100dpi/helvB18.pcf.gz",0x3F897CD52B0)
+    2015/08/04 01:58:08 [evince] (stderr) I ==============================================
+    2015/08/04 01:58:08 [evince] (stderr) 
+    [..]
 
 In the future we will develop tools to further aid debugging and policy development.
