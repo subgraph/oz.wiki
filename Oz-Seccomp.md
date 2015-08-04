@@ -51,5 +51,5 @@ Oz permits system calls to be generally restricted/permitted in blacklist/whitel
     wait4: 1
     [..]
 
-Blacklist policies follow the same format except that the listed system calls indicated those to be _restricted_.
+Blacklist policies follow the same format except that the listed system calls describe those to be _restricted_ rather than _permitted_.
 
