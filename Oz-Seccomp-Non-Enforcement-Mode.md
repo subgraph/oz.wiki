@@ -2,7 +2,7 @@
 
 (_Alpha - work in progress and still buggy.._)
 
-It is possible to run OZ sandboxed applications with Seccomp filter policies in an "audit-only" mode where the policies are not enforced by killing applications that violate them. Instead, filter-matched system calls are permitted to run and the event is reported to the oz-daemon console.
+It is possible to run OZ sandboxed applications with [Seccomp](https://github.com/subgraph/oz/wiki/Oz-Seccomp) filter policies in an "audit-only" mode where the policies are not enforced by killing applications that violate them. Instead, filter-matched system calls are permitted to run and the event is reported to the oz-daemon console.
 
 This feature is intended for use during the development of seccomp blacklist/whitelist policies or performing other system-level debugging of applications sandboxed in Oz. In general users should not disable enforcement as it removes an important sandboxing control.
 
