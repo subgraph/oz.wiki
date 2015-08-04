@@ -30,7 +30,7 @@ Oz general seccomp configuration is defined in each Oz application policy docume
 
 **Blacklist/Whitelist:** These are the locations of the seccomp policy documents. Oz seccomp policy document format is described in the next section.
 
-_Note that for now, the Oz policy as well as the seccomp policies must be whitelisted and accessible in the sandbox filesystem. _
+_Note that for now, the Oz policy as well as the seccomp policies must be whitelisted and accessible in the sandbox filesystem._
 
 ## Seccomp Policies
 
