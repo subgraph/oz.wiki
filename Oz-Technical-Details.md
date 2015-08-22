@@ -4,7 +4,7 @@ Demo vid 1: https://support.subgraph.com/videos/oz_evince_01.webm
 
 Demo vid 2: https://support.subgraph.com/videos/ozshell_evince_01.webm
 
-#Oz Technical Details
+# Technical Details
 
 ## Introduction
 
