@@ -23,40 +23,32 @@ When an application is configured to run without seccomp enforcement, the OZ oz-
 
 Audit events are (for now) written to the oz-daemon output and look like this:
 
-    [..]
-    2015/08/03 22:56:10 [evince] (stderr) I ==============================================
-    2015/08/03 22:56:10 [evince] (stderr) seccomp hit on sandbox pid 40 (/usr/bin/dbus-launch --autolaunch... --binary-syntax --close-stderr) syscall connect (42): 
-    2015/08/03 22:56:10 [evince] (stderr) 
-    2015/08/03 22:56:10 [evince] (stderr) connect(3,0x3B8C62E5270,20)
-    2015/08/03 22:56:10 [evince] (stderr) I ==============================================
-    2015/08/03 22:56:10 [evince] (stderr) 
-    2015/08/03 22:56:10 [evince] (stderr) I ==============================================
-    2015/08/03 22:56:10 [evince] (stderr) seccomp hit on sandbox pid 40 (/usr/bin/dbus-launch --autolaunch... --binary-syntax --close-stderr) syscall close (3): 
-    2015/08/03 22:56:10 [evince] (stderr) 
-    2015/08/03 22:56:10 [evince] (stderr) close(3)
-    2015/08/03 22:56:10 [evince] (stderr) I ==============================================
-    2015/08/03 22:56:10 [evince] (stderr) 
-    2015/08/03 22:56:10 [evince] (stderr) I ==============================================
-    2015/08/03 22:56:10 [evince] (stderr) seccomp hit on sandbox pid 40 (/usr/bin/dbus-launch --autolaunch... --binary-syntax --close-stderr) syscall write (1): 
-    2015/08/03 22:56:10 [evince] (stderr) 
-    2015/08/03 22:56:10 [evince] (stderr) write(2,"Autolaunch error: X11 initialization failed.\n",45)
-    2015/08/03 22:56:10 [evince] (stderr) I ==============================================
-    2015/08/03 22:56:10 [evince] (stderr) 
-    2015/08/03 22:56:10 [evince] (stderr) I ==============================================
-    2015/08/03 22:56:10 [evince] (stderr) seccomp hit on sandbox pid 40 (/usr/bin/dbus-launch --autolaunch... --binary-syntax --close-stderr) syscall exit_group (231): 
-    2015/08/03 22:56:10 [evince] (stderr) 
-    2015/08/03 22:56:10 [evince] (stderr) exit_group(1)
-    2015/08/03 22:56:10 [evince] (stderr) I ==============================================
-    2015/08/03 22:56:10 [evince] (stderr) 
-    2015/08/03 22:56:10 [evince] (stderr) I ==============================================
-    2015/08/03 22:56:10 [evince] (stderr) seccomp hit on sandbox pid 38 (/usr/bin/evince.unsafe) syscall wait4 (61): 
-    [..]
-    2015/08/04 01:58:08 [evince] (stderr) I ==============================================
-    2015/08/04 01:58:08 [evince] (stderr) seccomp hit on sandbox pid 39 (/usr/bin/evince.unsafe) syscall stat (4): 
-    2015/08/04 01:58:08 [evince] (stderr) 
-    2015/08/04 01:58:08 [evince] (stderr) stat("/usr/share/fonts/X11/100dpi/helvB18.pcf.gz",0x3F897CD52B0)
-    2015/08/04 01:58:08 [evince] (stderr) I ==============================================
-    2015/08/04 01:58:08 [evince] (stderr) 
-    [..]
+[..]
+    2015/10/29 18:59:35 [iceweasel] (stderr) I ==============================================
+    2015/10/29 18:59:35 [iceweasel] (stderr) seccomp hit on sandbox pid 49 (/usr/bin/iceweasel.unsafe )     syscall futex (202):
+    2015/10/29 18:59:35 [iceweasel] (stderr) 
+    2015/10/29 18:59:35 [iceweasel] (stderr) futex(0x2C1F383617C, FUTEX_WAKE_OP_PRIVATE, 1, 0x1,    {FUTEX_OP_SET, 0, FUTEX_OP_CMP_GT, 1}) 
+    2015/10/29 18:59:35 [iceweasel] (stderr) I ==============================================
+    2015/10/29 18:59:35 [iceweasel] (stderr) 
+    2015/10/29 19:00:31 [icedove] (stderr) I ==============================================
+    2015/10/29 19:00:31 [icedove] (stderr) seccomp hit on sandbox pid 63 (/usr/bin/icedove.unsafe ) syscall openat (257):
+    2015/10/29 19:00:31 [icedove] (stderr) 
+    2015/10/29 19:00:31 [icedove] (stderr) openat(AT_FDCWD, "/usr/lib/icedove/distribution/bundles", O_RDONLY|O_CLOEXEC|O_DIRECTORY)
+    2015/10/29 19:00:31 [icedove] (stderr) I ==============================================
+    2015/10/29 19:00:31 [icedove] (stderr) 
+    2015/10/30 17:12:19 [icedove] (stderr) I ==============================================
+    2015/10/30 17:12:19 [icedove] (stderr) seccomp hit on sandbox pid 69 (/usr/bin/icedove.unsafe ) syscall connect (42):
+    2015/10/30 17:12:19 [icedove] (stderr) 
+    2015/10/30 17:12:19 [icedove] (stderr) connect(31, {sin_family=AF_INET, sin_port=9050,     sin_addr=127.0.0.1}, 16)
+    2015/10/30 17:12:19 [icedove] (stderr) I ==============================================
+    2015/10/30 17:12:20 [icedove] (stderr) 
+    2015/10/30 17:12:21 [icedove] (stderr) I ==============================================
+    2015/10/30 17:12:21 [icedove] (stderr) seccomp hit on sandbox pid 70 (/usr/bin/icedove.unsafe ) syscall madvise (28):
+    2015/10/30 17:12:21 [icedove] (stderr) 
+    2015/10/30 17:12:21 [icedove] (stderr) 4 madvise(0x2649C88C000, 4096, MADV_DONTNEED)
+    2015/10/30 17:12:21 [icedove] (stderr) I ==============================================
+    2015/10/30 17:12:21 [icedove] (stderr) 
+
+[..]
 
 In the future we will develop tools to further aid debugging and policy development.
