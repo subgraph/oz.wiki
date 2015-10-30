@@ -23,7 +23,7 @@ When an application is configured to run without seccomp enforcement, the OZ oz-
 
 Audit events are (for now) written to the oz-daemon output and look like this:
 
-[..]
+    [..]
     2015/10/29 18:59:35 [iceweasel] (stderr) I ==============================================
     2015/10/29 18:59:35 [iceweasel] (stderr) seccomp hit on sandbox pid 49 (/usr/bin/iceweasel.unsafe )     syscall futex (202):
     2015/10/29 18:59:35 [iceweasel] (stderr) 
@@ -48,7 +48,6 @@ Audit events are (for now) written to the oz-daemon output and look like this:
     2015/10/30 17:12:21 [icedove] (stderr) 4 madvise(0x2649C88C000, 4096, MADV_DONTNEED)
     2015/10/30 17:12:21 [icedove] (stderr) I ==============================================
     2015/10/30 17:12:21 [icedove] (stderr) 
-
-[..]
+   [..]
 
 In the future we will develop tools to further aid debugging and policy development.
